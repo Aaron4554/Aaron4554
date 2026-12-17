@@ -6,7 +6,7 @@ Profile views since 9-Nov-2026
 
 Commit streak
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Aaron4554)](https://git.io/streak-stats)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Aaron4554&timezone=America/Detroit)](https://git.io/streak-stats)
 <!--
 
 Here are some ideas to get you started:
